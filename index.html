@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rebeca | Backend Developer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__inner container">
+      <div class="logo">
+        <span class="logo__mark">&lt;/&gt;</span>
+        <span class="logo__text">Rebeca</span>
+      </div>
+
+      <button class="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="cv/Rebeca-CV.pdf.pdf" target="_blank">CV</a></li>
+          <li><a href="#redes">Redes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero__inner container">
+      <div class="hero__content">
+        <h1>Rebeca | Backend Developer</h1>
+        <p class="hero__subtitle">
+          Trabajo en la lógica interna de las aplicaciones, creando sistemas claros, eficientes y bien organizados.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#contacto" class="btn btn--primary">Call me</a>
+          <a href="#proyectos" class="btn btn--ghost">Ver proyectos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="section section--alt sobre-mi">
+    <div class="container">
+      <h2>Sobre mí</h2>
+      <div class="sobre-mi__grid">
+        <p>
+          Soy desarrolladora enfocada en la lógica interna del software, creando sistemas estables, claros y bien estructurados. 
+          Disfruto organizar procesos, resolver problemas y mejorar cada detalle con orden, calma y optimización constante.
+        </p>
+
+        <p>
+          Estoy en aprendizaje constante, mejorando mi forma de trabajar para crear soluciones eficientes, claras y bien fundamentadas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+<section id="proyectos" class="section proyectos">
+  <div class="container">
+    <h2>Proyectos</h2>
+
+    <div class="grid-proyectos">
+
+      <article class="card">
+        <img src="assets/images/pp.jpg" alt="Café Primavera" class="card-img">
+        <h3>Café Primavera</h3>
+        <p>Frontend de una cafetería desarrollado con HTML, CSS y JavaScript.</p>
+        <div class="card__tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <a href="#" class="btn btn--small">Ver más</a>
+      </article>
+
+      <article class="card">
+        <img src="assets/images/cw.jpg" alt="Wellness Form" class="card-img">
+        <h3>Wellness Form · Spring Boot</h3>
+        <p>Formulario conectado a una API con validación y guardado en base de datos.</p>
+        <div class="card__tags">
+          <span>Spring Boot</span><span>PHP</span><span>Bootstrap</span>
+        </div>
+        <a href="#" class="btn btn--small">Ver más</a>
+      </article>
+
+      <article class="card">
+        <img src="assets/images/cm.jpg" alt="Camilo Meme" class="card-img">
+        <h3>Camilo Meme</h3>
+        <p>Web en React con login y registro mediante Firebase, rutas protegidas y Firestore.</p>
+        <div class="card__tags">
+          <span>React</span><span>Firebase</span><span>Firestore</span>
+        </div>
+        <a href="#" class="btn btn--small">Ver más</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="habilidades" class="section section--alt habilidades">
+  <div class="container">
+    <h2>Habilidades</h2>
+
+    <div class="skills-area">
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/java.png">Java</span></div>
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/MySQL.png">SQL</span></div>
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/android.png">Android<br>Studio</span></div>
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/git.png">Git</span></div>
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/figma.png">Figma</span></div>
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/MariaDB.png">MariaDB</span></div>
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/html.jpg">HTML</span></div>
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/css.jpg">CSS</span></div>
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/javascript.jpg">JavaScript</span></div>
+      <div class="bubble-wrapper"><span class="bubble"><img src="assets/images/icons/python.png">Python</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="section contacto">
+  <div class="container">
+    <h2>Contacto</h2>
+
+    <form id="contact-form" class="form" action="https://formspree.io/f/xanrnvdv" method="POST">
+      <div class="form__group">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
+      </div>
+
+      <div class="form__group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form__group">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--primary">Enviar</button>
+    </form>
+  </div>
+</section>
+
+<div id="form-alert" class="form-alert"></div>
+
+<footer class="footer" id="redes">
+  <div class="container footer__inner">
+
+    <div class="footer__block">
+      <p class="footer__title">Contacto</p>
+      <p>Email: <a href="mailto:acebercr9815@gmail.com">acebercr9815@gmail.com</a></p>
+    </div>
+
+    <div class="footer__block">
+      <p class="footer__title">Redes</p>
+      <p>
+        <a href="https://github.com/RebecaCRDev" target="_blank">GitHub</a> |
+        <a href="https://www.linkedin.com/in/rebeca-cristobal-roman-5251432ab/" target="_blank">LinkedIn</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer__copy">
+    <p>© 2025 Rebeca – Backend Developer</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
