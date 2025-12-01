@@ -14,8 +14,9 @@
   <header class="header">
     <div class="header__inner container">
       <div class="logo">
-        <span class="logo__mark">&lt;/&gt;</span>
-        <span class="logo__text">Rebeca</span>
+        <span class="logo__text">Rebe</span>
+        <span class="logo__mark">&lt;/loper&gt;</span>
+
       </div>
 
       <button class="nav-toggle" aria-label="Abrir menú">
@@ -130,7 +131,7 @@
   <div class="container">
     <h2>Contacto</h2>
 
-    <form id="contact-form" class="form" action="https://formspree.io/f/xanrnvdv" method="POST">
+    <form id="contact-form">
       <div class="form__group">
         <label for="nombre">Nombre</label>
         <input type="text" id="nombre" name="nombre" required>
@@ -148,10 +149,13 @@
 
       <button type="submit" class="btn btn--primary">Enviar</button>
     </form>
+
+    <div id="form-alert" class="form-alert">Mensaje enviado correctamente</div>
   </div>
 </section>
 
-<div id="form-alert" class="form-alert"></div>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
 
 <footer class="footer" id="redes">
   <div class="container footer__inner">
